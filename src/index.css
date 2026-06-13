@@ -1,0 +1,44 @@
+body{
+  margin: 9px 400px;
+  max-width: 500px;
+  background: rgba(0,0, 0.3, 0.8)
+}
+
+.student-card{
+  width: 450px;
+  background: wheat;
+  border-radius: 5px;
+  padding: 2px 20px;
+  margin-bottom: 4px;
+}
+ span{
+  font-size: 20px;
+  font-weight: bold;
+  color: rgba(236, 11, 11, 0.8);
+  
+}
+.student-card
+button{
+  color: brown;
+  border-radius: 20px;
+  border-left: none;
+  margin-bottom: 5px;
+}
+.profilestyle{
+  display: flex;
+  gap:20px;
+  flex-wrap: wrap;
+  color: green;
+}
+.beginner{
+  color: rosybrown;
+  font-size: bold;
+}
+.intermediate{
+  color: blue;
+  font-size: bold;
+}
+.advance{
+  color:brown;
+  font-size: bold;
+} 
